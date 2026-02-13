@@ -22,7 +22,12 @@ body{
 }
 
 a{
-    text-decoration: none;
+    text-decoration: underline;
+}
+
+a:hover{
+    color: red;
+    transition: 0.2s;
 }
 
 .banner{
@@ -37,17 +42,5 @@ a{
 }
 
 .hr2{
-    width: 40%;
-}
-
-.info{
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-}
-
-#links{
-    align-items: right;
-    justify-content: right;
-    text-align: right;
+    width: 50%;
 }
